@@ -1,4 +1,4 @@
-# CookMaster Temat projektu: 19. Serwis z przepisami kulinarnymi (React)  
+# CookMaster Temat projektu: 19. Serwis z przepisami kulinarnymi 
 Skład zespołu:  
 - Kacper S  
 - Kacper H  
