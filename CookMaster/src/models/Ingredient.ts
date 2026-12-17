@@ -1,5 +1,5 @@
 export class Ingredient {
-    id: string = "";
+    id: number = 0;
     name: string = "";
     amount: number = 0;
     unit: string = "";
