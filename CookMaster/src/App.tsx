@@ -1,5 +1,6 @@
 import "./App.css"
 import { recipes } from "./data/recipes";
+import NutritionBadge from "./components/NutritionBadge";
 
 function App() {
     return (
@@ -13,6 +14,10 @@ function App() {
                         <p className="recipe-category">Kategoria: {recipe.category}</p>
                         <p className="recipe-preptime">Czas przygotowania: {recipe.prepTime} min</p>
                         <p className="recipe-rating">Ocena: {recipe.rating}</p>
+                        <NutritionBadge 
+                            nutrition = {recipe.nutrition}
+                            compact = {false}
+                        />
                     </div>
                 ))}
             </div>
