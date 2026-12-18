@@ -1,7 +1,16 @@
 :root {
-    --background: #E4EEEA;
+    --background: #f5f7f5;
+    --text-color: #242424;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body{
+    font-family: Arial, sans-serif;
     background-color: var(--background);
+    color: var(--text-color);
 }
