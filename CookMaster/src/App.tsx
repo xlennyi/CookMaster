@@ -1,16 +1,31 @@
 import {useEffect, useState} from 'react';
 import type {Recipe} from './models/Recipe';
 import NutritionBadge from "./components/NutritionBadge";
+import StarRating from './components/StarRating';
 import testImage from "./assets/test.jpg"
 
 
 function App() {
     const [recipes, setRecipes] = useState<Recipe[]>([]);
+
     useEffect(() => {
         fetch("http://localhost:3001/recipes")
             .then((res) => res.json())
             .then((data) => setRecipes(data));
     }, []);
+
+    function changeRating(id: number, rating: number) {
+        const updatedRecipes = recipes.map(recipe => {
+            if (recipe.id === id) {
+                return { ...recipe, rating: rating };
+            }
+
+            return recipe;
+        });
+
+        setRecipes(updatedRecipes);
+    }
+
     return (
         <main className="max-w-7xl mx-auto p-6 flex flex-col gap-6 bg-surface-bg">
             <header className="text-center border-rosewood-300 border-b-2 pb-4">
@@ -29,7 +44,10 @@ function App() {
                         <p className="font-bold text-lg pb-2">{recipe.description}</p>
                             <p><b>Kategoria:</b> {recipe.category}</p>
                             <p><b>Czas przygotowania:</b> {recipe.prepTime} min</p>
-                            <p><b>Ocena:</b> {recipe.rating}</p>
+                            <StarRating
+                                rating={recipe.rating}
+                                onRatingChange={(rating) => changeRating(recipe.id, rating)}
+                            />
                             <p><b>Wartosci odzywcze:</b></p>
                             <p className="">
                         <NutritionBadge
