@@ -1,0 +1,252 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Kurczak z ryzem i brokulami",
+      "description": "Prosty, wysokobialkowy obiad gotowy w pol godziny.",
+      "category": "Obiady",
+      "prepTime": 30,
+      "servings": 2,
+      "rating": 5,
+      "isFavorite": true,
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "tags": [
+        "fit",
+        "kurczak",
+        "szybkie"
+      ],
+      "nutrition": {
+        "calories": 580,
+        "protein": 48,
+        "fat": 12,
+        "carbs": 68
+      },
+      "ingredients": [
+        {
+          "id": 1,
+          "name": "Piers z kurczaka",
+          "amount": 300,
+          "unit": "g"
+        },
+        {
+          "id": 2,
+          "name": "Ryz basmati",
+          "amount": 150,
+          "unit": "g"
+        },
+        {
+          "id": 3,
+          "name": "Brokul",
+          "amount": 200,
+          "unit": "g"
+        }
+      ],
+      "preparationSteps": [
+        "Ugotuj ryz wedlug instrukcji na opakowaniu.",
+        "Pokroj kurczaka w kostke, przypraw i smaz na patelni.",
+        "Ugotuj brokula na parze przez 5 minut i polacz calosc."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Krem z pomidorow z bazylia",
+      "description": "Gesta, aromatyczna zupa na chlodne dni.",
+      "category": "Zupy",
+      "prepTime": 25,
+      "servings": 4,
+      "rating": 4,
+      "isFavorite": false,
+      "createdAt": "2026-12-11T15:30:00.000Z",
+      "tags": [
+        "zupa",
+        "wege",
+        "pomidory"
+      ],
+      "nutrition": {
+        "calories": 240,
+        "protein": 6,
+        "fat": 9,
+        "carbs": 32
+      },
+      "ingredients": [
+        {
+          "id": 1,
+          "name": "Pomidory krojone z puszki",
+          "amount": 800,
+          "unit": "g"
+        },
+        {
+          "id": 2,
+          "name": "Cebula",
+          "amount": 1,
+          "unit": "szt."
+        },
+        {
+          "id": 3,
+          "name": "Bulion warzywny",
+          "amount": 500,
+          "unit": "ml"
+        }
+      ],
+      "preparationSteps": [
+        "Podsmaz posiekana cebule w garnku.",
+        "Dodaj pomidory oraz bulion i gotuj 15 minut.",
+        "Zblenduj na gladki krem i podawaj ze swieza bazylia."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Owsianka nocna ze skyrem",
+      "description": "Sniadanie gotowe od razu po wyjsciu z lozka.",
+      "category": "Sniadania",
+      "prepTime": 10,
+      "servings": 1,
+      "rating": 5,
+      "isFavorite": true,
+      "createdAt": "2026-12-12T08:00:00.000Z",
+      "tags": [
+        "sniadanie",
+        "fit",
+        "slodkie"
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": 28,
+        "fat": 8,
+        "carbs": 58
+      },
+      "ingredients": [
+        {
+          "id": 1,
+          "name": "Platki owsiane",
+          "amount": 60,
+          "unit": "g"
+        },
+        {
+          "id": 2,
+          "name": "Skyr naturalny",
+          "amount": 150,
+          "unit": "g"
+        },
+        {
+          "id": 3,
+          "name": "Borowki",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "preparationSteps": [
+        "Wymieszaj platki owsiane ze skyrem i odrobina mleka.",
+        "Wstaw do lodowki na cala noc.",
+        "Rano dodaj borowki na wierzch."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Makaron carbonara",
+      "description": "Klasyczny wloski makaron bez smietany.",
+      "category": "Obiady",
+      "prepTime": 20,
+      "servings": 2,
+      "rating": 4,
+      "isFavorite": false,
+      "createdAt": "2026-12-14T18:15:00.000Z",
+      "tags": [
+        "makaron",
+        "wloskie",
+        "szybkie"
+      ],
+      "nutrition": {
+        "calories": 710,
+        "protein": 29,
+        "fat": 34,
+        "carbs": 72
+      },
+      "ingredients": [
+        {
+          "id": 1,
+          "name": "Makaron spaghetti",
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "id": 2,
+          "name": "Boczek",
+          "amount": 120,
+          "unit": "g"
+        },
+        {
+          "id": 3,
+          "name": "Zoltka jaj",
+          "amount": 3,
+          "unit": "szt."
+        },
+        {
+          "id": 4,
+          "name": "Parmezan",
+          "amount": 50,
+          "unit": "g"
+        }
+      ],
+      "preparationSteps": [
+        "Ugotuj makaron al dente i zachowaj pol szklanki wody z gotowania.",
+        "Podsmaz boczek na chrupko.",
+        "Wymieszaj zoltka z tartym parmezanem i pieprzem.",
+        "Zdejmij patelnie z ognia, wrzuc makaron, wlej sos i odrobine wody z makaronu."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Nalesniki z twarogiem",
+      "description": "Domowe cienkie nalesniki na slodko.",
+      "category": "Desery",
+      "prepTime": 35,
+      "servings": 3,
+      "rating": 3,
+      "isFavorite": false,
+      "createdAt": "2026-12-15T14:00:00.000Z",
+      "tags": [
+        "deser",
+        "slodkie",
+        "klasyk"
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": 22,
+        "fat": 16,
+        "carbs": 68
+      },
+      "ingredients": [
+        {
+          "id": 1,
+          "name": "Make pszenna",
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "id": 2,
+          "name": "Mleko",
+          "amount": 350,
+          "unit": "ml"
+        },
+        {
+          "id": 3,
+          "name": "Jajka",
+          "amount": 2,
+          "unit": "szt."
+        },
+        {
+          "id": 4,
+          "name": "Twarog poltlusty",
+          "amount": 250,
+          "unit": "g"
+        }
+      ],
+      "preparationSteps": [
+        "Zmiksuj make, mleko i jajka na gladkie ciasto.",
+        "Usmaz cienkie nalesniki na rozgrzanej patelni.",
+        "Rozgniec twarog, naloz na nalesniki i zwin."
+      ]
+    }
+  ]
+}
