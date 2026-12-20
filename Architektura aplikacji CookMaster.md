@@ -30,7 +30,7 @@
 - **RecipeCard:** reużywalny w RecipeListPage i FavoritesPage. Props: recipe: Recipe. Callbacki: ulubione, ocena, usunięcie
 - **NutritionBadge:** reużywalny w RecipeCard i RecipeDetailsPage. Props: nutrition: NutritionInfo, compact: boolean. Tylko wyświetla makro
 - **StarRating:** reużywalny w RecipeCard i RecipeDetailsPage. Props: rating: number. Callback: zmiana oceny jako number
-- **IngredientList:** props: ingredients: Ingredient[], checkedIds: string[]. Callback: zaznaczenie składnika
+- **IngredientList:** props: ingredients: Ingredient[], checkedIds: number[]. Callback: zaznaczenie składnika
 - **StepList:** props: steps: string[], checkedIndices: number[]. Callback: zaznaczenie kroku
 
 **4. Schemat zależności**

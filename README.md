@@ -36,7 +36,7 @@ Klasy i pola:
     - preparationSteps: string[]  
   
 - Ingredient  
-    - id: string  
+    - id: number  
     - name: string  
     - amount: number  
     - unit: string  
